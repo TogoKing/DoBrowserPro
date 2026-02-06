@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do Browser - AI Automation</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Do Browser</span>
+            </div>
+            <button id="settingsBtn" class="settings-btn" title="Settings">⚙️</button>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Input Section -->
+            <div class="input-section">
+                <label for="prompt">What do you want to automate?</label>
+                <textarea 
+                    id="prompt" 
+                    placeholder="Example: Click the search button and type 'AI automation' then press Enter"
+                    rows="4"
+                ></textarea>
+            </div>
+
+            <!-- API Key Section (Hidden by default) -->
+            <div id="settingsPanel" class="settings-panel hidden">
+                <div class="settings-header">
+                    <h3>Settings</h3>
+                    <button id="closeSettings" class="close-btn">✕</button>
+                </div>
+                
+                <div class="setting-group">
+                    <label for="apiProvider">AI Provider</label>
+                    <select id="apiProvider">
+                        <option value="openai">OpenAI (GPT-4)</option>
+                        <option value="anthropic">Anthropic (Claude)</option>
+                        <option value="local">Local (Ollama)</option>
+                    </select>
+                </div>
+
+                <div class="setting-group">
+                    <label for="apiKey">API Key</label>
+                    <input 
+                        type="password" 
+                        id="apiKey" 
+                        placeholder="Enter your API key"
+                    >
+                    <small>Your API key is stored locally and never sent to our servers.</small>
+                </div>
+
+                <div class="setting-group">
+                    <label for="apiUrl">API URL (for local)</label>
+                    <input 
+                        type="text" 
+                        id="apiUrl" 
+                        placeholder="http://localhost:11434"
+                    >
+                </div>
+
+                <button id="saveSettings" class="btn btn-primary">Save Settings</button>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-group">
+                <button id="runBtn" class="btn btn-primary">
+                    <span class="btn-icon">▶️</span> Run Automation
+                </button>
+                <button id="stopBtn" class="btn btn-secondary hidden">
+                    <span class="btn-icon">⏹️</span> Stop
+                </button>
+            </div>
+
+            <!-- Status Section -->
+            <div id="status" class="status hidden">
+                <div class="status-header">
+                    <span class="status-indicator"></span>
+                    <span id="statusText">Initializing...</span>
+                </div>
+            </div>
+
+            <!-- Logs Section -->
+            <div class="logs-section">
+                <div class="logs-header">
+                    <span>Execution Log</span>
+                    <button id="clearLogs" class="clear-btn">Clear</button>
+                </div>
+                <div id="logs" class="logs"></div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <small>Do Browser v1.0.0 • Free Forever</small>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

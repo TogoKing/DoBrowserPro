@@ -1,0 +1,28 @@
+{
+  "name": "do-browser-extension",
+  "version": "1.0.0",
+  "description": "AI-powered browser automation extension. Free forever.",
+  "main": "background.js",
+  "scripts": {
+    "dev": "echo 'No build step needed. Load unpacked in Chrome.'",
+    "build": "echo 'This is a vanilla JS extension. No build required.'",
+    "test": "echo 'Add tests here'"
+  },
+  "keywords": [
+    "browser",
+    "automation",
+    "ai",
+    "chrome-extension",
+    "free"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/do-browser-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/do-browser-extension/issues"
+  },
+  "homepage": "https://github.com/yourusername/do-browser-extension#readme"
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Do Browser</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+            color: #f0f0f0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 600px;
+            background: rgba(26, 31, 58, 0.9);
+            border: 1px solid #2a2f4a;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #00ff88 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 16px;
+            color: #a0a0a0;
+            margin-bottom: 30px;
+        }
+        
+        .features {
+            text-align: left;
+            margin: 30px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .feature {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+        
+        .feature-icon {
+            font-size: 24px;
+            min-width: 30px;
+        }
+        
+        .feature-text h3 {
+            font-size: 14px;
+            margin-bottom: 4px;
+            color: #00ff88;
+        }
+        
+        .feature-text p {
+            font-size: 13px;
+            color: #a0a0a0;
+        }
+        
+        .cta-section {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid #2a2f4a;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #00ff88 0%, #00d4ff 100%);
+            color: #0a0e27;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        
+        .btn:hover {
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #a0a0a0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">⚡</div>
+        <h1>Welcome to Do Browser</h1>
+        <p class="subtitle">AI-powered browser automation. Free forever.</p>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <div class="feature-text">
+                    <h3>AI Automation</h3>
+                    <p>Describe what you want in plain English, and let AI handle it.</p>
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">⚙️</div>
+                <div class="feature-text">
+                    <h3>Browser Control</h3>
+                    <p>Click, type, extract data, take screenshots, and more.</p>
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🔒</div>
+                <div class="feature-text">
+                    <h3>Privacy First</h3>
+                    <p>Your data stays local. No tracking, no subscriptions.</p>
+                </div>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <div class="feature-text">
+                    <h3>Free Forever</h3>
+                    <p>No credits, no paywalls, no hidden fees.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <p style="margin-bottom: 15px; font-size: 14px;">Ready to get started?</p>
+            <button class="btn" onclick="openPopup()">Open Do Browser</button>
+        </div>
+        
+        <div class="footer">
+            <p>Do Browser v1.0.0 • Free Forever</p>
+        </div>
+    </div>
+    
+    <script>
+        function openPopup() {
+            chrome.action.openPopup();
+        }
+    </script>
+</body>
+</html>
